@@ -1,6 +1,6 @@
 export const experiences = [
   {
-    title: "Desarrollador Full Stack e Implementador en BeBot",
+    title: "Desarrollador Fullstack e Implementador en BeBot",
     type: "Contrato Temporal",
     company: "Argentina - Remoto | Ene 2026 • Ene 2027",
     name: "BeBot",

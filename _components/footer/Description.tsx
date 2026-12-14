@@ -8,9 +8,9 @@ export const Description = () => {
           </h3>
         </div>
         <p>
-          Desarrollador Frontend especializado en React y Next.js, creando
-          interfaces modernas, optimizadas y centradas en la experiencia del
-          usuario.
+          Desarrollador Full Stack especializado en React y Next.js, creando
+          aplicaciones modernas y escalables. Experiencia implementando chatbots
+          y agentes de IA conversacionales con herramientas como Botmaker.
         </p>
       </div>
     </div>

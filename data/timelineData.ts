@@ -1,15 +1,6 @@
 export const events = [
   {
     id: 1,
-    year: "2025",
-    title: "Curso de Iniciación al Desarrollo con IA",
-    institution: "BIG School",
-    description:
-      "En este curso aprendí a utilizar NotebookLM para alimentar modelos de inteligencia artificial. También profundicé en la ingeniería de prompts, la integración avanzada de herramientas, la implementación de buenas prácticas de seguridad y auditoría, además de explorar el uso de n8n para automatizar flujos de trabajo de manera eficiente.",
-    certificate: "/certificates/desarrollo-con-ia.pdf",
-  },
-  {
-    id: 2,
     year: "2024",
     title: "Typescript Esencial",
     institution: "Linkedin Learning - Remoto",
@@ -18,7 +9,7 @@ export const events = [
     certificate: "/certificates/typescript.pdf",
   },
   {
-    id: 3,
+    id: 2,
     year: "2024",
     title: "Figma Design",
     institution: "Desafío Latam - Remoto",
@@ -27,7 +18,7 @@ export const events = [
     certificate: "/certificates/taller-figma.pdf",
   },
   {
-    id: 4,
+    id: 3,
     year: "2024",
     title: "CSS Avanzado",
     institution: "Desafío Latam - Remoto",
@@ -36,7 +27,7 @@ export const events = [
     certificate: "/certificates/css-avanzado.pdf",
   },
   {
-    id: 5,
+    id: 4,
     year: "2023 - 2024",
     title: "Fullstack Developer Bootcamp",
     institution: "Soy Henry - Remoto",
@@ -45,7 +36,7 @@ export const events = [
     certificate: "/certificates/henry-fullstack.pdf",
   },
   {
-    id: 6,
+    id: 5,
     year: "2024",
     title: "EF SET English Certificate 45/100 - B1 Intermediate",
     institution: "EF",
@@ -54,7 +45,7 @@ export const events = [
     certificate: "/certificates/EF-SET-certificate.pdf",
   },
   {
-    id: 7,
+    id: 6,
     year: "2022",
     title:
       "Maquetación de sitios web dinámicos con Javascript y jQuery desde cero",
@@ -64,7 +55,7 @@ export const events = [
     certificate: "/certificates/javascript-jquery.pdf",
   },
   {
-    id: 8,
+    id: 7,
     year: "2022",
     title: "PHP 8 y MYSQL: El Curso Completo, Práctico y Desde Cero",
     institution: "Udemy - Remoto",
@@ -73,7 +64,7 @@ export const events = [
     certificate: "/certificates/php-mysql.pdf",
   },
   {
-    id: 9,
+    id: 8,
     year: "2021",
     title: "Alemán A1",
     institution: "Universidad Nacional de La Rioja",
@@ -82,7 +73,7 @@ export const events = [
     certificate: "/certificates/aleman-a1.png",
   },
   {
-    id: 10,
+    id: 9,
     year: "2018 - 2021",
     title: "Diseño y Producción Multimedia",
     institution: "Universidad Nacional de La Rioja (Sin terminar)",

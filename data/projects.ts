@@ -5,7 +5,7 @@ export const projects: Project[] = [
     title: "Pulse",
     type: "Experiencia laboral",
     content:
-      "✨ BeBot Pulse es una plataforma de analítica multitenant que permite a cada organización consultar las estadísticas de sus agentes conversacionales. Desarrollé el frontend de principio a fin, incluyendo el flujo de inicio de sesión y la integración con el backend para obtener y mostrar los datos de cada organización.<br/><br/>Un aspecto central del proyecto fue el desarrollo de los gráficos: diseñé e implementé visualizaciones personalizadas para presentar las métricas de forma clara e interactiva, utilizando Visx junto con utilidades de D3. También creé una librería propia de componentes reutilizables que da consistencia a la interfaz y facilita su evolución.<br/><br/>El frontend está desarrollado con Next.js, React y Tailwind CSS e incluye dashboards de analítica, gestión de usuarios, reportes y configuración del bot.",
+      "✨ Pulse es una plataforma de analítica multitenant que permite a cada organización consultar las estadísticas de sus agentes conversacionales. Desarrollé el frontend de principio a fin, incluyendo el flujo de inicio de sesión y la integración con el backend para obtener y mostrar los datos de cada organización.<br/><br/>Un aspecto central del proyecto fue el desarrollo de los gráficos: diseñé e implementé visualizaciones personalizadas para presentar las métricas de forma clara e interactiva, utilizando Visx junto con utilidades de D3. También creé una librería propia de componentes reutilizables que da consistencia a la interfaz y facilita su evolución.<br/><br/>El frontend está desarrollado con Next.js, React y Tailwind CSS e incluye dashboards de analítica, gestión de usuarios, reportes y configuración del bot.",
     repository: "",
     deploy: "https://pulse.bebot.design",
     logo: "/brands/pulse.svg",
@@ -151,7 +151,7 @@ export const projects: Project[] = [
     type: "Experiencia laboral",
     logo: "/brands/Iso.png",
     content:
-      "✨Realice una landing page para BeBot en la cual me encargue de implementar un chatbot creado con Voiceflow, optimizando la integración y garantizando un flujo conversacional fluido. Para enriquecer la experiencia de usuario, desarrollé animaciones complejas con Framer Motion y diseñé la interfaz con Tailwind CSS, logrando un sistema escalable y consistente.<br/><br/>🧪 Realicé el deploy estático en producción vía FTP, asegurando estabilidad y disponibilidad. Además, integré un script de Octopus para la gestión de suscripciones e implementé estados globales con Zustand para un control eficiente de la aplicación.",
+      "✨ Realice una landing page para BeBot en la cual me encargue de implementar un chatbot creado con Voiceflow, optimizando la integración y garantizando un flujo conversacional fluido. Para enriquecer la experiencia de usuario, desarrollé animaciones complejas con Framer Motion y diseñé la interfaz con Tailwind CSS, logrando un sistema escalable y consistente.<br/><br/>🧪 Realicé el deploy estático en producción vía FTP, asegurando estabilidad y disponibilidad. Además, integré un script de Octopus para la gestión de suscripciones e implementé estados globales con Zustand para un control eficiente de la aplicación.",
     repository: "",
     deploy: "https://www.cux.academy/",
     techs: [

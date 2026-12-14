@@ -33,7 +33,21 @@ export const Timeline = () => {
           Mi trayectoria educativa y certificaciones profesionales
         </p>
 
-        <div className="relative pb-6">
+        <div className="text-start md:text-center">
+          <div className="inline-flex items-center gap-2 px-6 py-3 bg-white dark:bg-slate-800 rounded-full border border-[#EDEBE8] dark:border-slate-700">
+            <div className="w-2 h-2 bg-blue-700 dark:bg-blue-500 rounded-full animate-pulse" />
+            <span className="text-slate-700 dark:text-slate-300 text-sm font-medium flex items-center gap-1">
+              En constante aprendizaje
+              <span className="flex items-end gap-[2px] ml-1">
+                <span className="dot w-1.5 h-1.5 bg-slate-700 dark:bg-slate-300 rounded-full inline-block animate-bounce1"></span>
+                <span className="dot w-1.5 h-1.5 bg-slate-700 dark:bg-slate-300 rounded-full inline-block animate-bounce2"></span>
+                <span className="dot w-1.5 h-1.5 bg-slate-700 dark:bg-slate-300 rounded-full inline-block animate-bounce3"></span>
+              </span>
+            </span>
+          </div>
+        </div>
+
+        <div className="relative pt-10 pb-6">
           <div className="absolute left-4 top-0 bottom-0 w-0.5 bg-slate-400 dark:bg-slate-700 md:left-1/2 md:-translate-x-px" />
 
           <div className="space-y-8">
@@ -97,20 +111,6 @@ export const Timeline = () => {
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-
-        <div className="text-start md:text-center">
-          <div className="inline-flex items-center gap-2 px-6 py-3 bg-white dark:bg-slate-800 rounded-full border border-[#EDEBE8] dark:border-slate-700">
-            <div className="w-2 h-2 bg-blue-700 dark:bg-blue-500 rounded-full animate-pulse" />
-            <span className="text-slate-700 dark:text-slate-300 text-sm font-medium flex items-center gap-1">
-              En constante aprendizaje
-              <span className="flex items-end gap-[2px] ml-1">
-                <span className="dot w-1.5 h-1.5 bg-slate-700 dark:bg-slate-300 rounded-full inline-block animate-bounce1"></span>
-                <span className="dot w-1.5 h-1.5 bg-slate-700 dark:bg-slate-300 rounded-full inline-block animate-bounce2"></span>
-                <span className="dot w-1.5 h-1.5 bg-slate-700 dark:bg-slate-300 rounded-full inline-block animate-bounce3"></span>
-              </span>
-            </span>
           </div>
         </div>
       </div>

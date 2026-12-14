@@ -67,7 +67,7 @@ export default function ContactForm() {
             <input
               id="name"
               {...register("name")}
-              placeholder="Daenerys Targaryen"
+              placeholder="Ingresa tu nombre..."
               className="p-3 rounded border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-[#090e1b] focus:ring-2 focus:ring-pink-700 focus:outline-0 focus:border-transparent"
             />
             {errors.name && (
@@ -87,7 +87,7 @@ export default function ContactForm() {
             <input
               id="subject"
               {...register("subject")}
-              placeholder="Tengo que conquistar Westeros"
+              placeholder="Ingresa tu asunto..."
               className="p-3 rounded border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-[#090e1b] focus:ring-2 focus:ring-pink-700 focus:outline-0 focus:border-transparent"
             />
             {errors.subject && (
@@ -107,7 +107,7 @@ export default function ContactForm() {
             <input
               id="email"
               {...register("email")}
-              placeholder="dany-dracarys@targaryen.com"
+              placeholder="Ingresa tu correo..."
               className="p-3 rounded border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-[#090e1b] focus:ring-2 focus:ring-pink-700 focus:outline-0 focus:border-transparent"
             />
             {errors.email && (
