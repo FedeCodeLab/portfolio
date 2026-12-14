@@ -500,35 +500,4 @@ export const projects: Project[] = [
     ],
     image: "/portadas/academia.png",
   },
-  {
-    title: "Ta Te Ti",
-    type: "Proyecto",
-    content:
-      "Aplicación web de juego de Ta Te Ti desarrollada para poner en práctica mis conocimientos en Javascript.",
-    repository: "https://github.com/FedeCodeLab/ta-te-ti",
-    deploy: "https://ta-te-ti-hazel.vercel.app/",
-    techs: [
-      {
-        name: "React",
-        img: "/logos/react.svg",
-      },
-      {
-        name: "Typescript",
-        img: "/logos/typescript.png",
-      },
-      {
-        name: "Javascript",
-        img: "/logos/javascript.png",
-      },
-      {
-        name: "CSS",
-        img: "/logos/css.svg",
-      },
-      {
-        name: "Vercel",
-        img: "/logos/vercel2.png",
-      },
-    ],
-    image: "/portadas/tateti.png",
-  },
 ];
