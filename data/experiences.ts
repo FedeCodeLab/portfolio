@@ -73,7 +73,7 @@ export const experiences = [
   {
     title: "Desarrollador Frontend Ssr en BeBot",
     type: "Contrato Temporal",
-    company: "Argentina - Remoto | Oct 2024 • Ene 2026",
+    company: "Argentina - Remoto | Oct 2024 • Dic 2025",
     name: "BeBot",
     img: "/brands/bebot.jpg",
     content:
