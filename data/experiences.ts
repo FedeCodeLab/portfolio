@@ -1,8 +1,79 @@
 export const experiences = [
   {
-    title: "Desarrollador Front-end Ssr",
+    title: "Desarrollador Fullstack en BeBot",
     type: "Contrato Temporal",
-    company: "BeBot (Argentina - Remoto) | Oct 2024 • Act",
+    company: "Argentina - Remoto | Ene 2026 • Ene 2027",
+    name: "BeBot",
+    img: "/brands/bebot2.svg",
+    content:
+      "Trabajé junto al equipo de Bebot construyendo interfaces escalables, mantenibles y orientadas al detalle. Desarrollé componentes reutilizables y animaciones con Framer Motion, aplicando Tailwind CSS para lograr un diseño coherente y visualmente atractivo. Implementé gráficos personalizados con Visx y utilidades de D3 para representar métricas de forma clara e interactiva.<br /><br/>Me desempeñé como implementador en Botmaker, creando y configurando agentes conversacionales, orquestadores y flujos adaptados a las necesidades de cada proyecto. Implementé chatbots con Voiceflow, optimicé sus integraciones y apliqué SSR para mejorar el rendimiento y el SEO.<br/><br/>Además, gestioné el estado global con Zustand, integré i18n con Next-intl para la internacionalización y realicé despliegues en Firebase y vía FTP, garantizando estabilidad y entregas confiables. Colaboré con el equipo de diseño UX para asegurar una experiencia de usuario fluida y consistente.",
+    techs: [
+      {
+        name: "Botmaker",
+        img: "/brands/botmaker.webp",
+      },
+      {
+        name: "Voiceflow",
+        img: "/logos/voiceflow.png",
+      },
+      {
+        name: "Next.js",
+        img: "/logos/next.svg",
+      },
+      {
+        name: "Typescript",
+        img: "/logos/typescript.png",
+      },
+      {
+        name: "Javascript",
+        img: "/logos/javascript.png",
+      },
+      {
+        name: "Tailwind",
+        img: "/logos/tailwind.svg",
+      },
+      {
+        name: "CSS",
+        img: "/logos/css.svg",
+      },
+      {
+        name: "Framer Motion",
+        img: "/logos/motion.svg",
+      },
+      {
+        name: "Firebase Hosting",
+        img: "/logos/firebase.svg",
+      },
+      {
+        name: "Cloud Fuctions (Firebase)",
+        img: "/logos/firebase.svg",
+      },
+      {
+        name: "i18n",
+        img: "/logos/i18n.png",
+      },
+      {
+        name: "Zustand",
+        img: "/logos/zustand.svg",
+      },
+      {
+        name: "Server-side rendering (SSR)",
+        img: "",
+      },
+      {
+        name: "Octopus",
+        img: "",
+      },
+      {
+        name: "FTP",
+        img: "",
+      },
+    ],
+  },
+  {
+    title: "Desarrollador Frontend Ssr en BeBot",
+    type: "Contrato Temporal",
+    company: "Argentina - Remoto | Oct 2024 • Ene 2026",
     name: "BeBot",
     img: "/brands/bebot.jpg",
     content:
@@ -37,7 +108,11 @@ export const experiences = [
         img: "/logos/motion.svg",
       },
       {
-        name: "Firebase",
+        name: "Firebase Hosting",
+        img: "/logos/firebase.svg",
+      },
+      {
+        name: "Cloud Fuctions (Firebase)",
         img: "/logos/firebase.svg",
       },
       {
@@ -67,9 +142,9 @@ export const experiences = [
     ],
   },
   {
-    title: "Desarrollador Front-end",
+    title: "Desarrollador Front-end en Kiura",
     type: "Contrato de Prácticas",
-    company: "Kiura (Colombia - Remoto) | May 2024 • Oct 2024",
+    company: "Colombia - Remoto | May 2024 • Oct 2024",
     name: "Kiura",
     img: "/brands/kiura.png",
     content:

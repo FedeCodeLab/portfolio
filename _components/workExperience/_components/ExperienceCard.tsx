@@ -57,7 +57,7 @@ export const ExperienceCard = ({
             <p className="text-lg font-semibold text-neutral-900 dark:text-white">
               {title}
             </p>
-            <p className="text-sm font-semibold text-blue-600">{type}</p>
+            <p className="text-sm font-semibold text-blue-200">{type}</p>
           </div>
         </div>
 
@@ -65,9 +65,10 @@ export const ExperienceCard = ({
           <p className="text-[15px] font-semibold text-[#666666] dark:text-white">
             {company}
           </p>
-          <p className="text-[#666666] dark:text-slate-400 text-[15px] font-medium">
-            {content}
-          </p>
+          <p
+            className="text-[#666666] dark:text-slate-400 text-[15px] font-medium"
+            dangerouslySetInnerHTML={{ __html: content }}
+          />
         </div>
 
         {techs && techs.length > 0 && (
