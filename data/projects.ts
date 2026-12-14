@@ -5,7 +5,7 @@ export const projects: Project[] = [
     title: "Pulse",
     type: "Experiencia laboral",
     content:
-      "✨ Bebot Pulse es una plataforma de analítica multitenant que permite a cada organización consultar las estadísticas de sus agentes conversacionales. Desarrollé el frontend de principio a fin, incluyendo el flujo de inicio de sesión y la integración con el backend para obtener y mostrar los datos de cada organización.<br/><br/>Un aspecto central del proyecto fue el desarrollo de los gráficos: diseñé e implementé visualizaciones personalizadas para presentar las métricas de forma clara e interactiva, utilizando Visx junto con utilidades de D3. También creé una librería propia de componentes reutilizables que da consistencia a la interfaz y facilita su evolución.<br/><br/>El frontend está desarrollado con Next.js, React y Tailwind CSS e incluye dashboards de analítica, gestión de usuarios, reportes y configuración del bot.",
+      "✨ BeBot Pulse es una plataforma de analítica multitenant que permite a cada organización consultar las estadísticas de sus agentes conversacionales. Desarrollé el frontend de principio a fin, incluyendo el flujo de inicio de sesión y la integración con el backend para obtener y mostrar los datos de cada organización.<br/><br/>Un aspecto central del proyecto fue el desarrollo de los gráficos: diseñé e implementé visualizaciones personalizadas para presentar las métricas de forma clara e interactiva, utilizando Visx junto con utilidades de D3. También creé una librería propia de componentes reutilizables que da consistencia a la interfaz y facilita su evolución.<br/><br/>El frontend está desarrollado con Next.js, React y Tailwind CSS e incluye dashboards de analítica, gestión de usuarios, reportes y configuración del bot.",
     repository: "",
     deploy: "https://pulse.bebot.design",
     logo: "/brands/pulse.svg",
@@ -104,7 +104,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    title: "Bebot Talent",
+    title: "BeBot Talent",
     type: "Experiencia laboral",
     content:
       "✨ Desarrollé la landing page de Talent Augmentation, una solución de BeBot para la incorporación flexible de profesionales especializados en UX, Producto, Conversational AI y tecnología. El sitio presenta el modelo de trabajo, sus beneficios, el proceso de integración y los perfiles disponibles, además de casos de clientes y un formulario de contacto protegido con reCAPTCHA.<br/><br/>La interfaz cuenta con una navegación dinámica, animaciones y transiciones con Framer Motion, secciones adaptadas a dispositivos móviles y escritorio, cambios de tema según la sección y contenido optimizado para posicionamiento web.",
