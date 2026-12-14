@@ -42,7 +42,7 @@ export const LeftContent = () => {
       </div>
 
       <div className="flex flex-col items-start gap-3">
-        <p className="font-[600] text-[.9rem]">Sígueme en Redes Sociales</p>
+        <p className="font-[600] text-[.9rem]">Contáctame a través de</p>
         <div className="text-white">
           <CTA />
         </div>

@@ -15,12 +15,6 @@ export const CTA = () => {
           <Linkedin size={25} color="#ffffff" />
         </div>
       </Link>
-
-      <Link href="https://www.instagram.com/fede.fpg" target="_blank">
-        <div className="bg-transparent bg-gradient-to-tr from-yellow-300 via-pink-600 to-purple-600 p-2 rounded-full hover:from-purple-600 hover:to-yellow-300 transition-colors duration-600">
-          <Instagram size={25} color="#ffffff" />
-        </div>
-      </Link>
     </div>
   );
 };
