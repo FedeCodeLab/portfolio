@@ -2,7 +2,212 @@ import { Project } from "@/types/project";
 
 export const projects: Project[] = [
   {
-    title: "BeBot Design",
+    title: "Pulse",
+    type: "Experiencia laboral",
+    content:
+      "✨ Bebot Pulse es una plataforma de analítica multitenant que permite a cada organización consultar las estadísticas de sus agentes conversacionales. Desarrollé el frontend de principio a fin, incluyendo el flujo de inicio de sesión y la integración con el backend para obtener y mostrar los datos de cada organización.<br/><br/>Un aspecto central del proyecto fue el desarrollo de los gráficos: diseñé e implementé visualizaciones personalizadas para presentar las métricas de forma clara e interactiva, utilizando Visx junto con utilidades de D3. También creé una librería propia de componentes reutilizables que da consistencia a la interfaz y facilita su evolución.<br/><br/>El frontend está desarrollado con Next.js, React y Tailwind CSS e incluye dashboards de analítica, gestión de usuarios, reportes y configuración del bot.",
+    repository: "",
+    deploy: "https://pulse.bebot.design",
+    logo: "/brands/pulse.svg",
+    techs: [
+      {
+        name: "Next.js",
+        img: "/logos/next.svg",
+      },
+      {
+        name: "Typescript",
+        img: "/logos/typescript.png",
+      },
+      {
+        name: "Tailwind",
+        img: "/logos/tailwind.svg",
+      },
+      {
+        name: "Framer Motion",
+        img: "/logos/motion.svg",
+      },
+      {
+        name: "Firebase hosting",
+        img: "/logos/firebase.svg",
+      },
+      {
+        name: "API rest",
+        img: "",
+      },
+      {
+        name: "Server-side rendering (SSR)",
+        img: "",
+      },
+    ],
+    image: "/portadas/bebot.PNG",
+    images: [
+      "/portadas/pulse/portada.png",
+      "/portadas/pulse/graphs.png",
+      "/portadas/pulse/tutorial.png",
+      "/portadas/pulse/resolution.png",
+      "/portadas/pulse/graphs2.png",
+      "/portadas/pulse/graphs3.png",
+      "/portadas/pulse/leasing.png",
+    ],
+  },
+  {
+    title: "BeBot Design 2026",
+    type: "Experiencia laboral",
+    content:
+      "✨ Desarrollé el sitio web corporativo de BeBot sobre Next.js, creando una experiencia escalable, moderna y orientada a la conversión. Trabajé junto al equipo de diseño para llevar su propuesta visual a una arquitectura modular con componentes reutilizables, animaciones con Framer Motion y una interfaz responsive basada en Tailwind CSS, cuidando la consistencia visual y la experiencia de usuario en desktop y mobile.<br/><br/>También implementé el formulario de contacto con la integración de ClickUp y trabajé en optimizaciones técnicas como el renderizado del lado del servidor, el SEO, la indexación y el rendimiento. La plataforma cuenta con secciones para servicios, proyectos, equipo, blog y contacto, con una integración lista para producción mediante Firebase Hosting y App Hosting.",
+    repository: "",
+    deploy: "https://bebot.design/",
+    logo: "/brands/bebot2.svg",
+    techs: [
+      {
+        name: "Next.js",
+        img: "/logos/next.svg",
+      },
+      {
+        name: "Typescript",
+        img: "/logos/typescript.png",
+      },
+      {
+        name: "Clickup",
+        img: "/logos/clickup.png",
+      },
+      {
+        name: "Tailwind",
+        img: "/logos/tailwind.svg",
+      },
+      {
+        name: "Framer Motion",
+        img: "/logos/motion.svg",
+      },
+      {
+        name: "Cloud functions | Firebase",
+        img: "/logos/firebase.svg",
+      },
+      {
+        name: "Firebase hosting",
+        img: "/logos/firebase.svg",
+      },
+      {
+        name: "Server-side rendering (SSR)",
+        img: "",
+      },
+    ],
+    image: "/portadas/bebot.PNG",
+    images: [
+      "/portadas/bebot2026/bebot2026.mp4",
+      "/portadas/bebot2026/proyectos.png",
+      "/portadas/bebot2026/form.png",
+      "/portadas/bebot2026/services.png",
+      "/portadas/bebot2026/dispositivo.png",
+      "/portadas/bebot2026/proyectos2.png",
+      "/portadas/bebot2026/final.png",
+    ],
+  },
+  {
+    title: "Bebot Talent",
+    type: "Experiencia laboral",
+    content:
+      "✨ Desarrollé la landing page de Talent Augmentation, una solución de BeBot para la incorporación flexible de profesionales especializados en UX, Producto, Conversational AI y tecnología. El sitio presenta el modelo de trabajo, sus beneficios, el proceso de integración y los perfiles disponibles, además de casos de clientes y un formulario de contacto protegido con reCAPTCHA.<br/><br/>La interfaz cuenta con una navegación dinámica, animaciones y transiciones con Framer Motion, secciones adaptadas a dispositivos móviles y escritorio, cambios de tema según la sección y contenido optimizado para posicionamiento web.",
+    repository: "",
+    deploy: "https://talent.bebot.design/",
+    logo: "/brands/bebot.jpg",
+    techs: [
+      {
+        name: "Next.js",
+        img: "/logos/next.svg",
+      },
+      {
+        name: "Typescript",
+        img: "/logos/typescript.png",
+      },
+      {
+        name: "Tailwind",
+        img: "/logos/tailwind.svg",
+      },
+      {
+        name: "Framer Motion",
+        img: "/logos/motion.svg",
+      },
+      {
+        name: "Cloud functions | Firebase",
+        img: "/logos/firebase.svg",
+      },
+      {
+        name: "Server-side rendering (SSR)",
+        img: "",
+      },
+    ],
+    image: "/portadas/bebot.PNG",
+    images: [
+      "/portadas/talent/video.mp4",
+      "/portadas/talent/cards.png",
+      "/portadas/talent/form.png",
+      "/portadas/talent/list.png",
+      "/portadas/talent/talent.png",
+    ],
+  },
+  {
+    title: "CUX Academy",
+    type: "Experiencia laboral",
+    logo: "/brands/Iso.png",
+    content:
+      "✨Realice una landing page para BeBot en la cual me encargue de implementar un chatbot creado con Voiceflow, optimizando la integración y garantizando un flujo conversacional fluido. Para enriquecer la experiencia de usuario, desarrollé animaciones complejas con Framer Motion y diseñé la interfaz con Tailwind CSS, logrando un sistema escalable y consistente.<br/><br/>🧪 Realicé el deploy estático en producción vía FTP, asegurando estabilidad y disponibilidad. Además, integré un script de Octopus para la gestión de suscripciones e implementé estados globales con Zustand para un control eficiente de la aplicación.",
+    repository: "",
+    deploy: "https://www.cux.academy/",
+    techs: [
+      {
+        name: "Next.js",
+        img: "/logos/next.svg",
+      },
+      {
+        name: "Typescript",
+        img: "/logos/typescript.png",
+      },
+      {
+        name: "Tailwind",
+        img: "/logos/tailwind.svg",
+      },
+      {
+        name: "CSS",
+        img: "/logos/css.svg",
+      },
+      {
+        name: "Framer Motion",
+        img: "/logos/motion.svg",
+      },
+      {
+        name: "Voiceflow",
+        img: "/logos/voiceflow.png",
+      },
+      {
+        name: "Zustand",
+        img: "/logos/zustand.svg",
+      },
+      {
+        name: "Server-side rendering (SSR)",
+        img: "",
+      },
+      {
+        name: "Octopus",
+        img: "",
+      },
+      {
+        name: "FTP",
+        img: "",
+      },
+    ],
+    image: "/portadas/cux.png",
+    images: [
+      "/portadas/cux/hero.png",
+      "/portadas/cux/shapes.mp4",
+      "/portadas/cux/courses.png",
+      "/portadas/cux/trainingVideo.mp4",
+      "/portadas/cux/highlight.png",
+      "/portadas/cux/training.png",
+    ],
+  },
+  {
+    title: "BeBot Design | Previous version",
     type: "Experiencia laboral",
     content:
       "✨ Implementé Next-intl para la internacionalización (i18n) en múltiples idiomas y apliqué renderizado del lado del servidor (SSR) para optimizar la performance y el SEO. Desarrollé animaciones complejas con Framer Motion y diseñé la interfaz con Tailwind CSS, logrando un sistema escalable, consistente y orientado a la experiencia del usuario.<br/><br/>🧪 Llevé a cabo tareas de optimización SEO técnico, identificando y resolviendo problemas de indexación y rendimiento. Finalmente, realicé el deploy con Firebase Hosting y Functions, asegurando estabilidad y disponibilidad en producción.",
@@ -39,7 +244,11 @@ export const projects: Project[] = [
         img: "/logos/motion.svg",
       },
       {
-        name: "Firebase",
+        name: "Cloud functions | Firebase",
+        img: "/logos/firebase.svg",
+      },
+      {
+        name: "Firebase hosting",
         img: "/logos/firebase.svg",
       },
       {
@@ -60,70 +269,6 @@ export const projects: Project[] = [
       "/portadas/bebot/cards.png",
       "/portadas/bebot/contact.png",
       "/portadas/bebot/tab.png",
-    ],
-  },
-  {
-    title: "CUX Academy",
-    type: "Experiencia laboral",
-    logo: "/brands/Iso.png",
-    content:
-      "✨ Implementé un chatbot creado con Voiceflow, optimizando la integración y garantizando un flujo conversacional fluido. Para enriquecer la experiencia de usuario, desarrollé animaciones complejas con Framer Motion y diseñé la interfaz con Tailwind CSS, logrando un sistema escalable y consistente.<br/><br/>🧪 Realicé el deploy estático en producción vía FTP, asegurando estabilidad y disponibilidad. Además, integré un script de Octopus para la gestión de suscripciones e implementé estados globales con Zustand para un control eficiente de la aplicación.",
-    repository: "",
-    deploy: "https://www.cux.academy/",
-    techs: [
-      {
-        name: "Next.js",
-        img: "/logos/next.svg",
-      },
-      {
-        name: "Typescript",
-        img: "/logos/typescript.png",
-      },
-      {
-        name: "Tailwind",
-        img: "/logos/tailwind.svg",
-      },
-      {
-        name: "CSS",
-        img: "/logos/css.svg",
-      },
-      {
-        name: "Framer Motion",
-        img: "/logos/motion.svg",
-      },
-      {
-        name: "Firebase",
-        img: "/logos/firebase.svg",
-      },
-      {
-        name: "Voiceflow",
-        img: "/logos/voiceflow.png",
-      },
-      {
-        name: "Zustand",
-        img: "/logos/zustand.svg",
-      },
-      {
-        name: "Server-side rendering (SSR)",
-        img: "",
-      },
-      {
-        name: "Octopus",
-        img: "",
-      },
-      {
-        name: "FTP",
-        img: "",
-      },
-    ],
-    image: "/portadas/cux.png",
-    images: [
-      "/portadas/cux/hero.png",
-      "/portadas/cux/shapes.mp4",
-      "/portadas/cux/courses.png",
-      "/portadas/cux/trainingVideo.mp4",
-      "/portadas/cux/highlight.png",
-      "/portadas/cux/training.png",
     ],
   },
   {
@@ -196,7 +341,7 @@ export const projects: Project[] = [
         img: "/logos/vercel2.png",
       },
       {
-        name: "API REST",
+        name: "API rest",
         img: "",
       },
     ],
@@ -238,7 +383,7 @@ export const projects: Project[] = [
         img: "/logos/vercel2.png",
       },
       {
-        name: "API REST",
+        name: "API rest",
         img: "",
       },
     ],
