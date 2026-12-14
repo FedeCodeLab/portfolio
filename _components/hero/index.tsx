@@ -21,11 +21,11 @@ export const Hero = () => {
       () =>
         setCurrentLogo((current) => {
           const currentIndex = heroLogos.findIndex(
-            (logo) => logo.name === current
+            (logo) => logo.name === current,
           );
           return heroLogos[(currentIndex + 1) % heroLogos.length].name;
         }),
-      3000
+      3000,
     );
     return () => window.clearInterval(timer);
   }, []);
@@ -77,10 +77,10 @@ export const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.6 }}
             >
-              Mi expertise en Frontend consiste en crear interfaces web accesibles
-              y de alto rendimiento. Utilizo React y Next.js para desarrollar
-              aplicaciones modernas optimizadas. Combino la solidez técnica con
-              una obsesión por la experiencia del usuario y el detalle estético.
+              Tengo experiencia desarrollando aplicaciones web modernas y
+              optimizadas con Next.js, además de crear agentes de IA
+              conversacionales. Combino la solidez técnica con un enfoque en la
+              experiencia del usuario y el detalle estético.
             </motion.p>
 
             <motion.div
