@@ -31,6 +31,22 @@ export const projects: Project[] = [
         img: "/logos/firebase.svg",
       },
       {
+        name: "Visx",
+        img: "/logos/visx.svg",
+      },
+      {
+        name: "D3",
+        img: "/logos/d3.png",
+      },
+      {
+        name: "Nest",
+        img: "/logos/nest.svg",
+      },
+      {
+        name: "PostgreSQL",
+        img: "/logos/postgre.svg",
+      },
+      {
         name: "API rest",
         img: "",
       },
