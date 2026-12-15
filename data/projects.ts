@@ -51,6 +51,51 @@ export const projects: Project[] = [
     ],
   },
   {
+    title: "Libreria de componentes",
+    type: "Experiencia laboral",
+    content:
+      "✨ Desarrollé una biblioteca de componentes de interfaz con React y TypeScript, lista para integrarse en aplicaciones web. Incluye alertas, avatares, acciones y estados del bot, botones, tarjetas, encabezados de chat, casillas de verificación, menús desplegables, carga de archivos, iconos, campos de entrada, etiquetas, enlaces, logos, modales, botones de opción, selectores, barras laterales, interruptores, tablas, pestañas, tags, notificaciones toast, tooltips, mensajes de usuario y componentes para representar turnos de conversación.<br /><br />Utilicé Storybook para documentar y mostrar ejemplos de los componentes, sus variantes y sus configuraciones. También preparé la biblioteca como un paquete reutilizable y la publiqué en GitHub Packages, para que pueda instalarse e integrarse en otros proyectos mediante tokens de acceso de GitHub.",
+    repository: "",
+    deploy: "",
+    logo: "/brands/bebot2.svg",
+    techs: [
+      {
+        name: "React",
+        img: "/logos/react.svg",
+      },
+      {
+        name: "React Storybook",
+        img: "/logos/storybook.svg",
+      },
+      {
+        name: "Github Packages",
+        img: "/logos/github.svg",
+      },
+      {
+        name: "Node Package Manager (NPM)",
+        img: "/logos/npm.png",
+      },
+      {
+        name: "Typescript",
+        img: "/logos/typescript.png",
+      },
+      {
+        name: "CSS",
+        img: "/logos/css.svg",
+      },
+    ],
+    image: "/portadas/bebot.PNG",
+    images: [
+      "/portadas/library/buttons.png",
+      "/portadas/library/modal.png",
+      "/portadas/library/sidebar.png",
+      "/portadas/library/alerts.png",
+      "/portadas/library/switchs.png",
+      "/portadas/library/cards.png",
+      "/portadas/library/dropdown.png",
+    ],
+  },
+  {
     title: "BeBot Design 2026",
     type: "Experiencia laboral",
     content:
