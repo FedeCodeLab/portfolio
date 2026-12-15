@@ -530,35 +530,4 @@ export const projects: Project[] = [
       "/portadas/expansiva/footer.png",
     ],
   },
-  {
-    title: "Academia de Alemán",
-    type: "Proyecto",
-    content:
-      "Landing Page diseñada y desarrollada como proyecto final para el curso Maquetación de sitios web dinámicos con Javascript y jQuery desde cero.",
-    repository: "",
-    deploy: "https://curso-aleman.surge.sh/",
-    techs: [
-      {
-        name: "Javascript",
-        img: "/logos/javascript.png",
-      },
-      {
-        name: "Jquery",
-        img: "/logos/jquery.png",
-      },
-      {
-        name: "HTML",
-        img: "/logos/html.svg",
-      },
-      {
-        name: "CSS",
-        img: "/logos/css.svg",
-      },
-      {
-        name: "Surge",
-        img: "/logos/surge.png",
-      },
-    ],
-    image: "/portadas/academia.png",
-  },
 ];
