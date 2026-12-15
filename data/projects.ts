@@ -102,10 +102,10 @@ export const projects: Project[] = [
     ],
     image: "/portadas/bebot.PNG",
     images: [
+      "/portadas/library/alerts.png",
       "/portadas/library/buttons.png",
       "/portadas/library/modal.png",
       "/portadas/library/sidebar.png",
-      "/portadas/library/alerts.png",
       "/portadas/library/switchs.png",
       "/portadas/library/cards.png",
       "/portadas/library/dropdown.png",
