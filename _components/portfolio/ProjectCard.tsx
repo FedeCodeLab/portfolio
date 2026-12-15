@@ -83,7 +83,9 @@ export const ProjectCard = ({
               images && images.length > 0 ? images[currentIndex] : image;
             openProjectModal(
               currentImage,
-              isVideo(currentImage) ? "video" : "image"
+              isVideo(currentImage) ? "video" : "image",
+              images,
+              currentIndex
             );
           }}
         >
@@ -202,7 +204,9 @@ export const ProjectCard = ({
                 onClick={() =>
                   openProjectModal(
                     images[currentIndex],
-                    isVideo(images[currentIndex]) ? "video" : "image"
+                    isVideo(images[currentIndex]) ? "video" : "image",
+                    images,
+                    currentIndex
                   )
                 }
               >
