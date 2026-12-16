@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Federico Guzmán | Fullstack Developer",
   description:
-    "Desarrollador Front-end enfocado en construir interfaces web funcionales, accesibles y de alta calidad. Combino conocimientos técnicos con atención al detalle para crear soluciones modernas y orientadas a la experiencia del usuario.",
+    "Portafolio de Federico Guzmán, desarrollador Fullstack especializado en interfaces modernas, accesibles y aplicaciones web orientadas a una excelente experiencia de usuario.",
   keywords: [
     "Frontend Developer",
     "Desarrollador Web",
@@ -11,20 +11,19 @@ export const metadata: Metadata = {
     "Portafolio",
     "Web Developer",
   ],
-  authors: [
-    { name: "Federico Guzman", url: "https://federicoguzman.vercel.app/" },
-  ],
+  authors: [{ name: "Federico Guzman", url: "https://federicoguzman.dev" }],
   creator: "Federico Guzmán",
   robots: "index, follow",
   openGraph: {
-    title: "Federico Guzmán | Frontend Developer",
+    title: "Federico Guzmán | Fullstack Developer",
     description:
-      "Construyo interfaces web modernas, accesibles y orientadas a la experiencia del usuario.",
-    url: "https://federicoguzman.vercel.app",
-    siteName: "federicoguzman",
+      "Portafolio de Federico Guzmán: desarrollo web moderno, accesible y orientado a la experiencia del usuario.",
+    url: "https://federicoguzman.dev",
+    siteName: "Federico Guzmán",
+    locale: "es_ES",
     type: "website",
   },
   alternates: {
-    canonical: "https://federicoguzman.vercel.app/",
+    canonical: "https://federicoguzman.dev",
   },
 };
