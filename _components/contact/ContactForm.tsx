@@ -66,6 +66,7 @@ export default function ContactForm() {
             </label>
             <input
               id="name"
+              disabled
               {...register("name")}
               placeholder="Ingresa tu nombre..."
               className="p-3 rounded border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-[#090e1b] focus:ring-2 focus:ring-pink-700 focus:outline-0 focus:border-transparent"
@@ -86,6 +87,7 @@ export default function ContactForm() {
             </label>
             <input
               id="subject"
+              disabled
               {...register("subject")}
               placeholder="Ingresa tu asunto..."
               className="p-3 rounded border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-[#090e1b] focus:ring-2 focus:ring-pink-700 focus:outline-0 focus:border-transparent"
@@ -106,6 +108,7 @@ export default function ContactForm() {
             </label>
             <input
               id="email"
+              disabled
               {...register("email")}
               placeholder="Ingresa tu correo..."
               className="p-3 rounded border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-[#090e1b] focus:ring-2 focus:ring-pink-700 focus:outline-0 focus:border-transparent"
@@ -126,6 +129,7 @@ export default function ContactForm() {
             </label>
             <textarea
               id="message"
+              disabled
               {...register("message")}
               placeholder="Contame qué tenés en mente…"
               className="p-3 h-32 resize-none rounded border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-[#090e1b] focus:ring-2 focus:ring-pink-700 focus:outline-0 focus:border-transparent"
@@ -139,8 +143,8 @@ export default function ContactForm() {
 
           <button
             type="submit"
-            disabled={loading}
-            className="rounded-full bg-blue-600 hover:bg-blue-700 dark:bg-blue-800 dark:hover:bg-blue-900 text-white py-3 px-4 cursor-pointer"
+            disabled
+            className="rounded-full bg-blue-600 dark:bg-blue-800 text-white py-3 px-4 cursor-not-allowed opacity-50"
           >
             {loading ? "Enviando..." : "Enviar mensaje"}
           </button>
