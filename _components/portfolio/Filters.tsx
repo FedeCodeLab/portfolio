@@ -39,18 +39,6 @@ export const Filters = () => {
         <Button
           size={"small"}
           className={`${
-            filterType === "Proyecto"
-              ? "text-white hover:bg-[#3098F3] hover:dark:bg-blue-800"
-              : "!bg-gray-200 border-2 border-gray-400 dark:border-transparent dark:!bg-[#1E293B] hover:!bg-[#3074f3] hover:dark:!bg-blue-950 hover:text-white"
-          }`}
-          onClick={() => handleSetFilterType("Proyecto")}
-        >
-          Proyecto
-        </Button>
-
-        <Button
-          size={"small"}
-          className={`${
             filterType === "Experiencia laboral"
               ? "text-white hover:bg-[#3098F3] hover:dark:bg-blue-800"
               : "!bg-gray-200 border-2 border-gray-400 dark:border-transparent dark:!bg-[#1E293B] hover:!bg-[#3074f3] hover:dark:!bg-blue-950 hover:text-white"
@@ -58,6 +46,18 @@ export const Filters = () => {
           onClick={() => handleSetFilterType("Experiencia laboral")}
         >
           Experiencia laboral
+        </Button>
+
+        <Button
+          size={"small"}
+          className={`${
+            filterType === "Proyecto"
+              ? "text-white hover:bg-[#3098F3] hover:dark:bg-blue-800"
+              : "!bg-gray-200 border-2 border-gray-400 dark:border-transparent dark:!bg-[#1E293B] hover:!bg-[#3074f3] hover:dark:!bg-blue-950 hover:text-white"
+          }`}
+          onClick={() => handleSetFilterType("Proyecto")}
+        >
+          Proyecto
         </Button>
       </div>
     </div>
