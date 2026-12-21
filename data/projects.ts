@@ -259,8 +259,8 @@ export const projects: Project[] = [
     ],
     image: "/portadas/cux.png",
     images: [
-      "/portadas/cux/hero.png",
       "/portadas/cux/shapes.mp4",
+      "/portadas/cux/hero.png",
       "/portadas/cux/courses.png",
       "/portadas/cux/trainingVideo.mp4",
       "/portadas/cux/highlight.png",
@@ -323,8 +323,8 @@ export const projects: Project[] = [
     ],
     image: "/portadas/bebot.PNG",
     images: [
-      "/portadas/bebot/bebot.PNG",
       "/portadas/bebot/training.mp4",
+      "/portadas/bebot/bebot.PNG",
       "/portadas/bebot/blog.png",
       "/portadas/bebot/people.mp4",
       "/portadas/bebot/cards.png",
