@@ -70,7 +70,7 @@ export const Timeline = () => {
                           : "md:col-start-2 md:pl-12"
                       }`}
                     >
-                      <span className="text-lg font-bold text-slate-600 dark:text-slate-500 pt-6">
+                      <span className="pt-6 text-lg font-bold text-neutral-200">
                         {event.year}
                       </span>
                     </div>
@@ -80,7 +80,7 @@ export const Timeline = () => {
                         index % 2 === 0 ? "md:pl-12" : "md:pr-12 md:col-start-1"
                       }
                     >
-                      <span className="inline-block md:hidden text-lg font-bold text-slate-500 mb-2">
+                      <span className="mb-2 inline-block text-lg font-bold text-neutral-200 md:hidden">
                         {event.year}
                       </span>
 
