@@ -18,10 +18,15 @@ export const CTA = ({ repository, deploy }: ProjectLinks) => {
         </LinkButton>
       )}
       {repository && (
-        <LinkButton href={repository} size={"small"} variant={"ghostGray"}>
+        <LinkButton
+          href={repository}
+          size={"small"}
+          variant={"ghostGray"}
+          className="dark:!bg-slate-700 dark:!text-white dark:hover:!bg-slate-800"
+        >
           <Github size={20} />
           <span className="transition-transform duration-300 group-hover:translate-x-1">
-            Repositorio
+            Ir al repositorio
           </span>
         </LinkButton>
       )}
