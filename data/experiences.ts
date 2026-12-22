@@ -13,12 +13,12 @@ export const experiences = [
         img: "/brands/botmaker.webp",
       },
       {
-        name: "Voiceflow",
-        img: "/logos/voiceflow.png",
-      },
-      {
         name: "Next.js",
         img: "/logos/next.svg",
+      },
+      {
+        name: "Voiceflow",
+        img: "/logos/voiceflow.png",
       },
       {
         name: "Typescript",
@@ -58,10 +58,6 @@ export const experiences = [
       },
       {
         name: "Server-side rendering (SSR)",
-        img: "",
-      },
-      {
-        name: "Octopus",
         img: "",
       },
       {
