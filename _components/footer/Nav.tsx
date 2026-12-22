@@ -18,7 +18,7 @@ export const Nav = () => {
           <li>
             <button
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-              className="cursor-pointer rounded-full py-1.5 hover:text-neutral-200"
+              className="cursor-pointer rounded-full py-1.5 hover:text-blue-400"
             >
               Inicio
             </button>

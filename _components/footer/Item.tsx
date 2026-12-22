@@ -27,7 +27,7 @@ export const Item = ({ sectionRef, children }: ItemProps) => {
     <li>
       <button
         onClick={() => scrollToSection(sectionRef)}
-        className="cursor-pointer rounded-full py-1.5 hover:text-neutral-200"
+        className="cursor-pointer rounded-full py-1.5 hover:text-blue-400"
       >
         {children}
       </button>

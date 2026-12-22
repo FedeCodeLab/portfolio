@@ -9,7 +9,7 @@ export const CTA = ({ repository, deploy }: ProjectLinks) => {
         <LinkButton
           href={deploy}
           size={"small"}
-          className="!rounded-full !border-neutral-950 !bg-neutral-950 !text-white hover:!border-neutral-800 hover:!bg-neutral-800 dark:!border-neutral-950 dark:!bg-neutral-950 dark:!text-white dark:hover:!border-neutral-800 dark:hover:!bg-neutral-800"
+          className="!rounded-full !border-blue-800 !bg-blue-800 !text-white hover:!border-blue-900 hover:!bg-blue-900 dark:!border-blue-800 dark:!bg-blue-800 dark:!text-white dark:hover:!border-blue-900 dark:hover:!bg-blue-900"
         >
           <Shortcut size={20} />
           <span className="transition-transform duration-300 group-hover:translate-x-1">

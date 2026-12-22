@@ -12,7 +12,7 @@ export const Links = () => {
 
         <div className="flex flex-col justify-center lg:justify-start gap-3 text-white">
           <CTA />
-          <div className="flex gap-1 items-center text-neutral-800 dark:text-gray-400">
+          <div className="flex gap-1 items-center text-neutral-800 dark:text-neutral-100">
             <Email size={20} />
             <Link
               href="mailto:federicoguzman.css@gmail.com"
