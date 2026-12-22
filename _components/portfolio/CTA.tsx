@@ -13,7 +13,7 @@ export const CTA = ({ repository, deploy }: ProjectLinks) => {
         >
           <Shortcut size={20} />
           <span className="transition-transform duration-300 group-hover:translate-x-1">
-            Visitar
+            Visitar sitio
           </span>
         </LinkButton>
       )}
