@@ -47,6 +47,10 @@ export const ProjectCard = ({
     return () => clearInterval(interval);
   }, [images?.length, isHovered, inView]);
 
+  useEffect(() => {
+    if (!inView) setCurrentIndex(0);
+  }, [inView]);
+
   const nextSlide = () => {
     if (!images) return;
     setCurrentIndex((prev) => (prev + 1) % images.length);
@@ -72,12 +76,12 @@ export const ProjectCard = ({
           transition: { duration: 0.6, ease: "easeOut" },
         },
       }}
-      className="will-change-transform relative overflow-hidden rounded-lg flex flex-col"
+      className="will-change-transform relative overflow-hidden rounded-2xl border border-white/70 bg-white p-4 shadow-[0_24px_70px_rgba(2,15,35,0.22)] md:p-6 lg:p-7"
     >
       <div className="relative z-10 flex flex-col lg:flex-row">
         {/* -------- Mobile Image/Carousel -------- */}
         <div
-          className="relative block lg:hidden w-full h-[250px] cursor-pointer"
+          className="relative block lg:hidden w-full h-[230px] cursor-pointer overflow-hidden rounded-xl bg-neutral-100 shadow-[0_16px_24px_-14px_rgba(2,15,35,0.55)]"
           onClick={() => {
             const currentImage =
               images && images.length > 0 ? images[currentIndex] : image;
@@ -85,7 +89,7 @@ export const ProjectCard = ({
               currentImage,
               isVideo(currentImage) ? "video" : "image",
               images,
-              currentIndex
+              currentIndex,
             );
           }}
         >
@@ -105,7 +109,7 @@ export const ProjectCard = ({
                     autoPlay
                     muted
                     loop
-                    className="object-cover w-full h-full rounded-md"
+                    className="object-cover w-full h-full"
                   />
                 ) : (
                   <Image
@@ -114,7 +118,7 @@ export const ProjectCard = ({
                     alt="Portada"
                     quality={100}
                     sizes="(max-width: 768px) 100vw, 500px"
-                    className="object-cover rounded-md"
+                    className="object-cover"
                   />
                 )}
               </motion.div>
@@ -126,12 +130,12 @@ export const ProjectCard = ({
               alt="Portada"
               quality={100}
               sizes="(max-width: 768px) 100vw, 500px"
-              className="object-cover rounded-md"
+              className="object-cover"
             />
           )}
         </div>
 
-        <div className="pt-6 lg:py-0 lg:pl-0 lg:pr-16 flex flex-col flex-3">
+        <div className="pt-6 lg:order-1 lg:py-0 lg:pr-10 flex flex-col flex-3">
           <div className="flex flex-col justify-center gap-2">
             <div className="pb-4">
               <div className="flex items-center gap-2">
@@ -144,30 +148,32 @@ export const ProjectCard = ({
                     className="size-[2rem] rounded-full"
                   />
                 )}
-                <h4 className="text-[2rem] font-semibold">{title}</h4>
+                <h4 className="text-2xl font-bold tracking-tight text-neutral-700 md:text-[2rem]">
+                  {title}
+                </h4>
               </div>
-              <p className="text-[12px] py-[2px] font-semibold bg-blue-100 text-blue-800  dark:bg-[#1E293B] w-fit dark:text-white px-2 rounded-full">
+              <p className="mt-2 text-[11px] uppercase tracking-wide font-bold bg-blue-50 text-blue-800 w-fit px-3 py-1 rounded-full border border-blue-100">
                 {type}
               </p>
             </div>
             <p
-              className="text-gray-800 font-semibold dark:text-gray-400 lg:max-w-[500px]"
+              className="text-neutral-800 text-[.95rem] leading-relaxed "
               dangerouslySetInnerHTML={{ __html: content }}
             />
 
             {list && (
-              <ul className="text-gray-400 text-[14px]">
+              <ul className="space-y-1 text-neutral-700 text-[14px]">
                 {list.map((item, index) => (
                   <li key={index}>✨ {item}</li>
                 ))}
               </ul>
             )}
 
-            <div className="flex flex-wrap gap-2 mt-2">
+            <div className="flex flex-wrap gap-2 mt-4">
               {techs.map((tech, index) => (
                 <span
                   key={index}
-                  className="select-none bg-white text-neutral-800 dark:bg-[#24334d] dark:text-white text-xs px-4 py-[6px] rounded-full font-semibold flex items-center gap-2 border border-[#E8E8E8] dark:dark:border-slate-700"
+                  className="select-none bg-neutral-50 text-neutral-700 text-xs px-3 py-[6px] rounded-full font-semibold flex items-center gap-2 border border-neutral-200"
                 >
                   {typeof tech === "object" && tech.img && tech.img !== "" ? (
                     <>
@@ -189,24 +195,28 @@ export const ProjectCard = ({
               ))}
             </div>
           </div>
-          <div className="mt-auto md:mt-0 pt-6">
-            <CTA repository={repository} deploy={deploy} />
-          </div>
+          {(repository || deploy) && (
+            <div className="mt-auto md:mt-0 pt-5 border-neutral-200">
+              <CTA repository={repository} deploy={deploy} />
+            </div>
+          )}
         </div>
 
-        <div className="relative w-full hidden lg:flex flex-col gap-4 md:w-auto md:min-w-[500px]">
+        <div
+          className="relative w-full hidden lg:order-2 lg:flex flex-col gap-3 lg:w-[48%] lg:min-w-[420px] lg:self-stretch"
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
+        >
           {images && images.length > 0 ? (
-            <div className="flex flex-col gap-4">
+            <div className="flex min-h-[362px] h-full flex-col gap-3">
               <div
-                className="relative w-full h-[300px] rounded-md group cursor-pointer"
-                onMouseEnter={() => setIsHovered(true)}
-                onMouseLeave={() => setIsHovered(false)}
+                className="relative w-full min-h-[250px] flex-[2] rounded-xl group cursor-pointer overflow-hidden bg-neutral-100 shadow-[0_16px_24px_-14px_rgba(2,15,35,0.55)]"
                 onClick={() =>
                   openProjectModal(
                     images[currentIndex],
                     isVideo(images[currentIndex]) ? "video" : "image",
                     images,
-                    currentIndex
+                    currentIndex,
                   )
                 }
               >
@@ -234,7 +244,7 @@ export const ProjectCard = ({
                         alt="Portada"
                         quality={100}
                         sizes="(max-width: 1200px) 50vw, 600px"
-                        className="object-cover rounded-md"
+                        className="object-cover"
                       />
                     )}
                   </motion.div>
@@ -245,7 +255,7 @@ export const ProjectCard = ({
                     e.stopPropagation();
                     prevSlide();
                   }}
-                  className="absolute size-10 flex items-center justify-center left-2 top-1/2 -translate-y-1/2 bg-blue-800/50 hover:bg-blue-800 text-white p-2 rounded-full z-20"
+                  className="absolute size-10 flex items-center justify-center left-2 top-1/2 -translate-y-1/2 bg-neutral-950/70 hover:bg-neutral-950 text-white p-2 rounded-full border-0 z-20"
                 >
                   <ChevronLeft size={22} />
                 </button>
@@ -254,45 +264,59 @@ export const ProjectCard = ({
                     e.stopPropagation();
                     nextSlide();
                   }}
-                  className="absolute size-10 flex items-center justify-center right-2 top-1/2 -translate-y-1/2 bg-blue-800/50 hover:bg-blue-800 text-white p-2 rounded-full z-20"
+                  className="absolute size-10 flex items-center justify-center right-2 top-1/2 -translate-y-1/2 bg-neutral-950/70 hover:bg-neutral-950 text-white p-2 rounded-full border-0 z-20"
                 >
                   <ChevronRight size={22} />
                 </button>
               </div>
+              {images.length > 1 && (
+                <div
+                  className={`grid min-h-[100px] flex-1 gap-3 ${
+                    images.length > 2 ? "grid-cols-2" : "grid-cols-1"
+                  }`}
+                >
+                  {[1, 2]
+                    .filter((offset) => offset < images.length)
+                    .map((offset) => {
+                      const index = (currentIndex + offset) % images.length;
+                      const preview = images[index];
 
-              <div className="grid grid-cols-3 gap-4 h-[100px]">
-                {[1, 2, 3].map((offset) => {
-                  const index = (currentIndex + offset) % images.length;
-                  const item = images[index];
-                  return (
-                    <div
-                      key={index}
-                      className="relative w-full h-full rounded-md overflow-hidden cursor-pointer"
-                      onClick={() => setCurrentIndex(index)}
-                    >
-                      {isVideo(item) ? (
-                        <video
-                          src={item}
-                          className="absolute inset-0 object-cover w-full h-full"
-                        />
-                      ) : (
-                        <Image
-                          src={item}
-                          fill
-                          alt={`Thumbnail ${index}`}
-                          quality={100}
-                          sizes="200px"
-                          className="object-cover"
-                        />
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
+                      return (
+                        <button
+                          key={index}
+                          type="button"
+                          aria-label={`Mostrar imagen ${index + 1}`}
+                          onClick={() => setCurrentIndex(index)}
+                          className="relative min-h-0 overflow-hidden rounded-xl border-0 bg-neutral-100 p-0 shadow-[0_12px_20px_-14px_rgba(2,15,35,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
+                        >
+                          {isVideo(preview) ? (
+                            <video
+                              src={preview}
+                              autoPlay
+                              muted
+                              loop
+                              playsInline
+                              className="absolute inset-0 size-full object-cover"
+                            />
+                          ) : (
+                            <Image
+                              src={preview}
+                              fill
+                              alt={`Vista previa ${index + 1}`}
+                              quality={90}
+                              sizes="(max-width: 1200px) 25vw, 300px"
+                              className="object-cover"
+                            />
+                          )}
+                        </button>
+                      );
+                    })}
+                </div>
+              )}
             </div>
           ) : (
             <div
-              className="relative w-full h-[300px] rounded-md cursor-pointer"
+              className="relative w-full h-[300px] rounded-xl cursor-pointer overflow-hidden bg-neutral-100 shadow-[0_16px_24px_-14px_rgba(2,15,35,0.55)]"
               onClick={() => openProjectModal(image, "image")}
             >
               <Image
@@ -301,7 +325,7 @@ export const ProjectCard = ({
                 alt="Portada"
                 quality={100}
                 sizes="(max-width: 1200px) 50vw, 600px"
-                className="object-cover rounded-md"
+                className="object-cover"
               />
             </div>
           )}

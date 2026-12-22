@@ -19,7 +19,7 @@ export const WorkExperience = () => {
       className="will-change-transform w-[90%] max-w-[1250px] mx-auto flex flex-col items-center justify-center gap-14 pt-20"
     >
       <h2 className="heading-3 text-center md:!text-[4xl] !font-bold text-neutral-800 dark:text-neutral-200">
-        <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 dark:from-blue-700 via-70% via-pink-600 to-pink-700">
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-300 to-blue-400">
           Experiencia
         </span>{" "}
         Laboral

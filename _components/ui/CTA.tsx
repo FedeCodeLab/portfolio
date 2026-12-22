@@ -5,14 +5,14 @@ export const CTA = () => {
   return (
     <div className="flex justify-center lg:justify-start gap-4">
       <Link href="https://github.com/FedeCodeLab" target="_blank">
-        <div className="bg-transparent bg-gradient-to-tr from-gray-800 to-purple-800 p-2 rounded-full hover:from-purple-800 hover:to-gray-800 transition-colors duration-600">
+        <div className="bg-white p-2 rounded-full border border-neutral-200 text-neutral-950 hover:-translate-y-0.5 hover:bg-neutral-100 transition-all duration-300">
           <Github size={25} />
         </div>
       </Link>
 
       <Link href="https://www.linkedin.com/in/federico-guzman/" target="_blank">
-        <div className="bg-transparent bg-gradient-to-tr from-blue-900 to-blue-500 p-2 rounded-full hover:from-blue-500 hover:to-blue-900 transition-colors duration-600">
-          <Linkedin size={25} color="#ffffff" />
+        <div className="bg-white p-2 rounded-full border border-neutral-200 text-neutral-950 hover:-translate-y-0.5 hover:bg-neutral-100 transition-all duration-300">
+          <Linkedin size={25} color="#000000" />
         </div>
       </Link>
     </div>

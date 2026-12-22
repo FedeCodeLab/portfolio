@@ -28,8 +28,8 @@ export const Filters = () => {
           size={"small"}
           className={`${
             filterType === "Todos"
-              ? "text-white hover:bg-[#3098F3] hover:dark:bg-blue-800"
-              : "!bg-gray-200 border-2 border-gray-400 dark:border-transparent dark:!bg-[#1E293B] hover:!bg-[#3074f3] hover:dark:!bg-blue-950 hover:text-white"
+              ? "text-white bg-neutral-900 border-neutral-900 dark:text-neutral-950 dark:bg-white dark:border-white"
+              : "!bg-white border-neutral-300 text-neutral-700 hover:!bg-neutral-100 hover:border-neutral-400 dark:!bg-neutral-900/70 dark:border-neutral-700 dark:text-neutral-200 dark:hover:!bg-neutral-800 dark:hover:border-neutral-600"
           }`}
           onClick={() => handleSetFilterType("Todos")}
         >
@@ -40,8 +40,8 @@ export const Filters = () => {
           size={"small"}
           className={`${
             filterType === "Experiencia laboral"
-              ? "text-white hover:bg-[#3098F3] hover:dark:bg-blue-800"
-              : "!bg-gray-200 border-2 border-gray-400 dark:border-transparent dark:!bg-[#1E293B] hover:!bg-[#3074f3] hover:dark:!bg-blue-950 hover:text-white"
+              ? "text-white bg-neutral-900 border-neutral-900 dark:text-neutral-950 dark:bg-white dark:border-white"
+              : "!bg-white border-neutral-300 text-neutral-700 hover:!bg-neutral-100 hover:border-neutral-400 dark:!bg-neutral-900/70 dark:border-neutral-700 dark:text-neutral-200 dark:hover:!bg-neutral-800 dark:hover:border-neutral-600"
           }`}
           onClick={() => handleSetFilterType("Experiencia laboral")}
         >
@@ -52,8 +52,8 @@ export const Filters = () => {
           size={"small"}
           className={`${
             filterType === "Proyecto"
-              ? "text-white hover:bg-[#3098F3] hover:dark:bg-blue-800"
-              : "!bg-gray-200 border-2 border-gray-400 dark:border-transparent dark:!bg-[#1E293B] hover:!bg-[#3074f3] hover:dark:!bg-blue-950 hover:text-white"
+              ? "text-white bg-neutral-900 border-neutral-900 dark:text-neutral-950 dark:bg-white dark:border-white"
+              : "!bg-white border-neutral-300 text-neutral-700 hover:!bg-neutral-100 hover:border-neutral-400 dark:!bg-neutral-900/70 dark:border-neutral-700 dark:text-neutral-200 dark:hover:!bg-neutral-800 dark:hover:border-neutral-600"
           }`}
           onClick={() => handleSetFilterType("Proyecto")}
         >

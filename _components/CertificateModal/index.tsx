@@ -43,14 +43,14 @@ export const CertificateModal = () => {
             <a
               href={certificate.url}
               download
-              className="p-2 text-slate-400 hover:text-white hover:bg-slate-700 rounded-lg transition-all cursor-pointer"
+              className="p-2 text-slate-400 hover:text-white hover:bg-slate-700 rounded-full transition-all cursor-pointer"
               title="Descargar certificado"
             >
               <Download size={20} />
             </a>
             <button
               onClick={closeCertificate}
-              className="p-2 text-slate-400 hover:text-white hover:bg-slate-700 rounded-lg transition-all cursor-pointer"
+              className="p-2 text-slate-400 hover:text-white hover:bg-slate-700 rounded-full transition-all cursor-pointer"
               title="Cerrar"
             >
               <Close size={20} />

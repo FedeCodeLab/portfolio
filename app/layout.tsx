@@ -1,6 +1,6 @@
 import { GoogleReCaptcha } from "@/_components/contact/GoogleReCaptcha";
 import { metadata as siteMetadata } from "@/lib/metadata";
-import { pixelify, inter } from "@/lib/fonts";
+import { inter } from "@/lib/fonts";
 import { Navbar } from "@/_components/navbar";
 import { Footer } from "@/_components/footer";
 import { CertificateModal } from "@/_components/CertificateModal";
@@ -17,10 +17,10 @@ export default function RootLayout({
   return (
     <html lang="es" className="dark">
       <body
-        className={`${pixelify.variable} ${inter.variable} antialiased relative min-h-screen`}
+        className={`${inter.variable} antialiased relative min-h-screen`}
       >
         {/* Fondo fijo */}
-        <div className="fixed inset-0 h-screen w-screen bg-[#F4F2EE] dark:bg-transparent dark:bg-gradient-to-br dark:from-[#0f1220] from-[10%] dark:via-neutral-950 dark:to-[#2c142c] -z-10" />
+        <div className="page-background fixed inset-0 -z-10 h-screen w-screen" />
 
         {/* Contenido */}
         <GoogleReCaptcha>

@@ -1,12 +1,13 @@
 export const LeftNav = () => {
   return (
-    <div className=" w-[200px]">
-      <h1
+    <div className="size-10 shrink-0">
+      <button
         onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-        className="font-pixelifySans heading-5 inline text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-pink-700 hover:from-pink-700 hover:to-blue-400 cursor-pointer transition-colors duration-300"
+        aria-label="Volver al inicio"
+        className="flex size-10 cursor-pointer items-center justify-center rounded-full transition-transform duration-300 hover:scale-105"
       >
-        Federico Guzmán
-      </h1>
+        <img src="/favicon.ico" alt="" width={36} height={36} />
+      </button>
     </div>
   );
 };

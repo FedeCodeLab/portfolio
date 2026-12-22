@@ -30,7 +30,7 @@ export const CTA = () => {
       </LinkButton>
 
       <LinkButton href="https://www.linkedin.com/in/federico-guzman/">
-        <Linkedin size={20} color="#ffffff" />
+        <Linkedin size={20} color="#000000" />
         <span className="transition-transform duration-300 group-hover:translate-x-1">
           LinkedIn
         </span>

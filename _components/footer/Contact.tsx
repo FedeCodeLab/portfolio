@@ -32,7 +32,7 @@ export const Contact = () => {
           <p>¡Hablemos y hagámoslo realidad!</p>
           <Button
             onClick={() => scrollToSection(contactRef)}
-            className="text-white !bg-[#3098F3] hover:!bg-blue-700  dark:!bg-blue-800 dark:hover:!bg-blue-900"
+            className="border border-neutral-200 bg-white text-neutral-950 shadow-sm hover:border-neutral-300 hover:bg-neutral-100 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:border-neutral-200 dark:hover:bg-neutral-200"
           >
             Comenzar proyecto
           </Button>

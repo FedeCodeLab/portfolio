@@ -2,17 +2,18 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #061735;
+  --foreground: #ededed;
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
 }
 
 @theme {
   /* Colores */
-  --color-destacado: #ff0000;
+  --color-destacado: #6366f1;
   /* Fuentes */
   --font-inter: "Inter", sans-serif;
   --font-gtWalsheimPro: "GT Walsheim Pro", sans-serif;
-  --font-pixelify: "Pixelify Sans", sans-serif;
   --font-inter: "Inter", sans-serif;
 }
 
@@ -20,12 +21,8 @@
   font-family: var(--font-inter);
 }
 
-.font-pixelifySans {
-  font-family: var(--font-pixelifySans);
-}
-
 button {
-  font-family: var(--font-pixelifySans);
+  font-family: var(--font-inter);
 }
 
 @theme inline {
@@ -105,13 +102,6 @@ button {
   --weight-semibold: 600;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 li,
 button {
   transition: all 0.3s ease;
@@ -123,6 +113,21 @@ button {
 
 body {
   font-family: var(--font-inter);
+}
+
+.page-background {
+  background-color: #f8fafc;
+}
+
+.dark .page-background {
+  background-color: #061735;
+  background-image: linear-gradient(
+    180deg,
+    #3c72a4 0%,
+    #155a9a 16%,
+    #0b427d 45%,
+    #061735 100%
+  );
 }
 
 .heading-1 {
@@ -231,4 +236,9 @@ body {
 .animate-bounce3 {
   animation: bounceDot 1.4s infinite ease-in-out;
   animation-delay: 0.4s;
+}
+
+.experience-content strong {
+  color: inherit !important;
+  font-weight: 650;
 }

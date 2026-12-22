@@ -9,20 +9,20 @@ export const CenterNav = () => {
 
   return (
     <nav>
-      <ul className="flex gap-5 items-center text-[16px] font-[400]">
-        <Item span="01." sectionRef={skillsRef}>
+      <ul className="flex gap-2 items-center text-[14px] font-semibold">
+        <Item sectionRef={skillsRef}>
           Habilidades
         </Item>
-        <Item span="02." sectionRef={experienceRef}>
+        <Item sectionRef={experienceRef}>
           Experiencia
         </Item>
-        <Item span="03." sectionRef={portfolioRef}>
+        <Item sectionRef={portfolioRef}>
           Portfolio
         </Item>
-        <Item span="04." sectionRef={timelineRef}>
+        <Item sectionRef={timelineRef}>
           Certificados
         </Item>
-        <Item span="05." sectionRef={contactRef}>
+        <Item sectionRef={contactRef}>
           Contacto
         </Item>
       </ul>

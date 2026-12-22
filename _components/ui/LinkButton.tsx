@@ -4,16 +4,16 @@ import * as React from "react";
 import Link from "next/link";
 
 const buttonVariants = cva(
-  "group flex items-center justify-center gap-2 font-pixelifySans whitespace-nowrap rounded-[50px] cursor-pointer transition-colors duration-500 font-[500]",
+  "group font-inter flex items-center justify-center gap-2 whitespace-nowrap rounded-full cursor-pointer transition-all duration-300 font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 dark:focus-visible:ring-white",
   {
     variants: {
       variant: {
         default:
-          "border border-transparent dark:border-blue-700 bg-[#3098F3] dark:bg-blue-800 hover:bg-blue-700 dark:hover:bg-blue-900 text-white",
+          "border border-neutral-900 bg-neutral-900 text-white shadow-sm hover:-translate-y-0.5 hover:border-neutral-800 hover:bg-neutral-800 hover:shadow-md active:translate-y-0 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:border-neutral-200 dark:hover:bg-neutral-200",
         ghost:
-          "border-2 border-transparent dark:border-[#3098F3] dark:border-blue-700 hover:border-blue-700 dark:hover:border-blue-900",
+          "border border-neutral-300 bg-white text-neutral-800 hover:border-neutral-400 hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-100 dark:hover:border-neutral-600 dark:hover:bg-neutral-800",
         ghostGray:
-          "text-neutral-800 dark:text-slate-300 border-2 border-gray-400 dark:hover:bg-[#1E293B] hover:border-[#1E293B] bg-gray-200 hover:bg-gray-300 dark:bg-transparent",
+          "border border-slate-200 bg-white text-slate-700 shadow-sm hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900/70 dark:text-slate-200 dark:hover:border-slate-600 dark:hover:bg-slate-800",
         disabled: "bg-dark border-default text-disabled cursor-not-allowed",
       },
       size: {

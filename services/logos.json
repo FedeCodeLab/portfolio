@@ -30,11 +30,6 @@
     "image": "/logos/tailwind.svg"
   },
   {
-    "id": "logo-7",
-    "name": "SaSS",
-    "image": "/logos/sass.svg"
-  },
-  {
     "id": "logo-8",
     "name": "CSS",
     "image": "/logos/css.svg"
@@ -86,21 +81,6 @@
     "image": "/logos/express.svg"
   },
   {
-    "id": "logo-18",
-    "name": "Figma",
-    "image": "/logos/figma.svg"
-  },
-  {
-    "id": "logo-19",
-    "name": "MUI",
-    "image": "/logos/mui.svg"
-  },
-  {
-    "id": "logo-20",
-    "name": "Motion",
-    "image": "/logos/motion.svg"
-  },
-  {
     "id": "logo-21",
     "name": "Firebase",
     "image": "/logos/firebase.svg"
@@ -109,5 +89,15 @@
     "id": "logo-22",
     "name": "Vercel",
     "image": "/logos/vercel2.png"
+  },
+  {
+    "id": "logo-23",
+    "name": "Botmaker",
+    "image": "/brands/botmaker.webp"
+  },
+  {
+    "id": "logo-24",
+    "name": "Voiceflow",
+    "image": "/logos/voiceflow.png"
   }
 ]

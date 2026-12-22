@@ -102,6 +102,7 @@ export const projects: Project[] = [
     ],
     image: "/portadas/bebot.PNG",
     images: [
+      "/portadas/library/portada.png",
       "/portadas/library/alerts.png",
       "/portadas/library/buttons.png",
       "/portadas/library/modal.png",
@@ -155,6 +156,7 @@ export const projects: Project[] = [
     ],
     image: "/portadas/bebot.PNG",
     images: [
+      "/portadas/bebot2026/portada.png",
       "/portadas/bebot2026/bebot2026.mp4",
       "/portadas/bebot2026/proyectos.png",
       "/portadas/bebot2026/form.png",
@@ -200,6 +202,7 @@ export const projects: Project[] = [
     ],
     image: "/portadas/bebot.PNG",
     images: [
+      "/portadas/talent/portada3.png",
       "/portadas/talent/video.mp4",
       "/portadas/talent/cards.png",
       "/portadas/talent/form.png",
@@ -259,6 +262,7 @@ export const projects: Project[] = [
     ],
     image: "/portadas/cux.png",
     images: [
+      "/portadas/cux/portadacux.png",
       "/portadas/cux/shapes.mp4",
       "/portadas/cux/hero.png",
       "/portadas/cux/courses.png",
@@ -323,6 +327,7 @@ export const projects: Project[] = [
     ],
     image: "/portadas/bebot.PNG",
     images: [
+      "/portadas/bebot/portada4.png",
       "/portadas/bebot/training.mp4",
       "/portadas/bebot/bebot.PNG",
       "/portadas/bebot/blog.png",

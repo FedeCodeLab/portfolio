@@ -36,12 +36,15 @@ export const Hero = () => {
         <div className="md:max-w-[600px] flex flex-col gap-6">
           <div className="flex flex-col text-center md:text-start">
             <motion.div
-              className="md:min-h-[72px] font-inter font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 dark:from-blue-600 via-pink-700 dark:via-pink-600 to-pink-700 text-[2.2rem] md:text-[48px]"
+              className="md:min-h-[72px] font-inter font-bold text-[2.2rem] md:text-[48px]"
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
-              Hola, soy Federico
+              <span className="text-white">Hola, soy </span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-300 to-blue-400">
+                Federico
+              </span>
             </motion.div>
 
             <motion.div
@@ -72,15 +75,18 @@ export const Hero = () => {
 
           <div className="flex flex-col gap-6">
             <motion.p
-              className="text-lg text-gray-700 dark:text-gray-400 text-center md:text-start font-medium"
+              className="text-lg text-gray-700 dark:text-slate-200 text-center md:text-start font-medium"
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.6 }}
             >
-              Tengo experiencia desarrollando aplicaciones web modernas y
-              optimizadas con Next.js, además de crear agentes de IA
-              conversacionales. Combino la solidez técnica con un enfoque en la
-              experiencia del usuario y el detalle estético.
+              Desarrollo aplicaciones web con Next.js y React, desde sitios y
+              dashboards hasta integraciones y visualizaciones de datos.
+              También trabajo como implementador de soluciones
+              conversacionales: configuro agentes, flujos e integraciones con
+              Botmaker y Voiceflow, además de incorporar herramientas de IA.
+              Me enfoco en interfaces claras, escalables y listas para
+              producción.
             </motion.p>
 
             <motion.div

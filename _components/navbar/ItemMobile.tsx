@@ -29,7 +29,7 @@ export const ItemMobile = ({ sectionRef, children }: ItemProps) => {
   return (
     <button
       onClick={() => scrollToSection(sectionRef)}
-      className="dark:hover:text-white hover:bg-neutral-300 hover:dark:bg-[#141622] py-3 cursor-pointer text-neutral-800 dark:text-slate-300"
+      className="mx-4 my-1 rounded-full py-3.5 cursor-pointer font-medium text-neutral-700 transition-colors duration-300 hover:bg-neutral-100 hover:text-neutral-950 dark:text-neutral-300 dark:hover:bg-neutral-900 dark:hover:text-white"
     >
       <span className="">{children}</span>
     </button>
