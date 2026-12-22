@@ -36,7 +36,7 @@ export const LeftContent = () => {
           </p>
           <a
             href={`mailto:${email}`}
-            className="inline-flex items-center gap-2 rounded-full bg-blue-800 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-800 focus-visible:ring-offset-2"
+            className="inline-flex items-center gap-2 rounded-full bg-[#0060bb] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#004f9a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0060bb] focus-visible:ring-offset-2"
           >
             <Email size={18} />
             Escribime

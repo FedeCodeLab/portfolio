@@ -9,7 +9,7 @@ export const CTA = ({ repository, deploy }: ProjectLinks) => {
         <LinkButton
           href={deploy}
           size={"small"}
-          className="!rounded-full !border-blue-800 !bg-blue-800 !text-white hover:!border-blue-900 hover:!bg-blue-900 dark:!border-blue-800 dark:!bg-blue-800 dark:!text-white dark:hover:!border-blue-900 dark:hover:!bg-blue-900"
+          className="!rounded-full !border-[#0060bb] !bg-[#0060bb] !text-white hover:!border-[#004f9a] hover:!bg-[#004f9a] dark:!border-[#0060bb] dark:!bg-[#0060bb] dark:!text-white dark:hover:!border-[#004f9a] dark:hover:!bg-[#004f9a]"
         >
           <Shortcut size={20} />
           <span className="transition-transform duration-300 group-hover:translate-x-1">
@@ -22,7 +22,7 @@ export const CTA = ({ repository, deploy }: ProjectLinks) => {
           href={repository}
           size={"small"}
           variant={"ghostGray"}
-          className="dark:!bg-slate-700 dark:!text-white dark:hover:!bg-slate-800"
+          className="!border-[#0060bb] !bg-[#0060bb] !text-white hover:!border-[#004f9a] hover:!bg-[#004f9a] dark:!border-[#0060bb] dark:!bg-[#0060bb] dark:!text-white dark:hover:!border-[#004f9a] dark:hover:!bg-[#004f9a]"
         >
           <Github size={20} />
           <span className="transition-transform duration-300 group-hover:translate-x-1">

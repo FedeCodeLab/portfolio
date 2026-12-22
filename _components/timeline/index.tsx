@@ -97,7 +97,7 @@ export const Timeline = () => {
                         {event.certificate && (
                           <Button
                             size={"small"}
-                            className="!rounded-full !border-blue-800 !bg-blue-800 !text-white hover:!border-blue-900 hover:!bg-blue-900 dark:!border-blue-800 dark:!bg-blue-800 dark:!text-white dark:hover:!border-blue-900 dark:hover:!bg-blue-900"
+                            className="!rounded-full !border-[#0060bb] !bg-[#0060bb] !text-white hover:!border-[#004f9a] hover:!bg-[#004f9a] dark:!border-[#0060bb] dark:!bg-[#0060bb] dark:!text-white dark:hover:!border-[#004f9a] dark:hover:!bg-[#004f9a]"
                             onClick={() =>
                               openCertificate(event.certificate, event.title)
                             }
