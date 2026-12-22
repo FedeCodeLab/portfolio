@@ -36,9 +36,7 @@ export const Portfolio = () => {
     >
       <div className="flex flex-col gap-6 items-center w-full">
         <h2 className="heading-3 text-center md:!text-[4xl] !font-bold text-neutral-800 dark:text-neutral-200">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-300 to-blue-400">
-            Proyectos
-          </span>{" "}
+          <span>Proyectos</span>{" "}
           Destacados
         </h2>
 

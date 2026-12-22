@@ -17,9 +17,7 @@ export default function Tecnologies() {
     <section ref={skillsRef} className="relative overflow-hidden">
       <div className="overflow-visible flex flex-col gap-14 md:pt-16">
         <h2 className="heading-3 text-center md:!text-[4xl] !font-bold text-neutral-800 dark:text-neutral-200">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-300 to-blue-400">
-            Habilidades
-          </span>{" "}
+          <span>Habilidades</span>{" "}
           Técnicas
         </h2>
 

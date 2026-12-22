@@ -42,7 +42,7 @@ export const Hero = () => {
               transition={{ duration: 0.5, delay: 0.2 }}
             >
               <span className="text-white">Hola, soy </span>
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-300 to-blue-400">
+              <span className="text-white">
                 Federico
               </span>
             </motion.div>

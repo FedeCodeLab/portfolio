@@ -5,6 +5,7 @@ import { Navbar } from "@/_components/navbar";
 import { Footer } from "@/_components/footer";
 import { CertificateModal } from "@/_components/CertificateModal";
 import { ProjectModal } from "@/_components/portfolio/ProjectModal";
+import { PageBackground } from "@/_components/PageBackground";
 import "./globals.css";
 
 export const metadata = siteMetadata;
@@ -20,7 +21,7 @@ export default function RootLayout({
         className={`${inter.variable} antialiased relative min-h-screen`}
       >
         {/* Fondo fijo */}
-        <div className="page-background fixed inset-0 -z-10 h-screen w-screen" />
+        <PageBackground />
 
         {/* Contenido */}
         <GoogleReCaptcha>

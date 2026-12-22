@@ -13,7 +13,7 @@ export const Logo = ({ name, image }: BrandProps) => {
           className="object-contain size-[60px] md:size-[80px]"
         />
       </div>
-      <span className="rounded-full bg-white/85 px-2 py-1 text-xs font-semibold text-neutral-900 backdrop-blur-md">
+      <span className="rounded-full bg-white/95 px-2 py-1 text-xs font-semibold text-neutral-900 backdrop-blur-md">
         {name}
       </span>
     </div>
